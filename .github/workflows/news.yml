@@ -1,0 +1,51 @@
+name: Publish Paddock PI
+on:
+  push:
+    branches: [main]
+  schedule:
+    # every six hours, all year
+    - cron: "17 1,7,13,19 * * *"
+    # every 15 minutes, 6 am to 1 am Sydney time, Thursday to Sunday. Stops at the first step unless a race weekend is on.
+    - cron: "7,22,37,52 19-23 * * 3-6"
+    - cron: "7,22,37,52 0-13 * * 4-6,0"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: ${{ github.event_name == 'push' }}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.go.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: go
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          case "$CRON" in
+            "7,22,37,52 "*)
+              mkdir -p site
+              if python3 race_day.py | grep -q race=true && python3 update_news.py --if-changed | grep -q changed=true
+              then echo "go=true" >> "$GITHUB_OUTPUT"; else echo "go=false" >> "$GITHUB_OUTPUT"; fi ;;
+            *) echo "go=true" >> "$GITHUB_OUTPUT" ;;
+          esac
+  publish:
+    needs: check
+    if: needs.check.outputs.go == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p site && cp index.html results.js sw.js manifest.webmanifest icon-*.png preview.png site/ && python3 make_calendars.py site/cal && python3 update_news.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
