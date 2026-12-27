@@ -3,9 +3,13 @@ import json, re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+def is_local(series):
+    """State and club racing. index.html has the same rule."""
+    return series == "State Racing" or series.startswith("Improved Production NSW")
+
 def is_race_day(day, rounds):
     """rounds: [first day, day after the last, venue, series]; days are YYYYMMDD."""
-    return any(first <= day < end and set(series) != {"State Racing"} for first, end, _, series in rounds)
+    return any(first <= day < end and not all(map(is_local, series)) for first, end, _, series in rounds)
 
 def load(path="index.html", pattern=r"^const ROUNDS=(\[.*\]);$"):
     with open(path, encoding="utf-8") as f:
