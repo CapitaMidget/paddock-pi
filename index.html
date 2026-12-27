@@ -1164,7 +1164,7 @@ if(!was&&trail[trail.length-2]===h)trail.pop();else trail.push(h);
 const y=was?0:spot[h]||0;route();forward=false;scrollTo(0,y);if(supAt)toSup()});
 $("back").onclick=()=>{const h=here(),up=/^(driver|round)-/.test(h)?toSeries(cat):h.startsWith("series-")?folderOf(root(cat)):inFolder()?"categories":"home";
 if(trail.length<2){go(up);return}const m=moves;history.back();setTimeout(()=>{if(moves===m)go(up)},400)};
-[["goDay","home"],["goFav","favourites"],["goAll","categories"],["goNews","latest-news"],["goSet","my-settings"]].forEach(([b,h])=>$(b).onclick=()=>go(h));
+[["goDay","home"],["goFav","favourites"],["goAll","categories"],["goNews","latest-news"],["goSet","my-settings"]].forEach(([b,h])=>$(b).onclick=()=>{if(h==="home"&&bcat&&here()!==h)bcat="";go(h)});
 $("goFind").onclick=()=>{if(here()!=="find")$("q").value="";go("find")};
 /* Visitor counting with GoatCounter: totals only, no cookies and no visitor id. Off when COUNT is empty,
    off away from the public site, and off for anyone who opts out or whose browser asks not to be tracked. */
