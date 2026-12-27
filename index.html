@@ -214,6 +214,10 @@ main nav.bbar:not(.tabs):not(.band nav) button[aria-pressed=true]{background:var
 .tl li:has(>button,>div){padding:0}.tl li>button,.tl li>div{flex:1;display:flex;gap:10px;align-items:center;min-height:48px;padding:10px 12px;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-align:left}.tl [role=img]{font-weight:700}.tl .on{background:color-mix(in srgb,var(--c),transparent 88%)}
 .tld{margin:12px 0 6px;font-weight:600}.made{margin:0 0 10px;font-weight:600}
 .keep{display:flex;align-items:center;gap:8px;margin:10px 0;font-size:14px;color:var(--mute)}.keep span{flex:1}.keep button{flex:none;min-height:46px;padding:0 16px;border:0;border-radius:12px;background:var(--navy);color:#fff;font-weight:700}
+.back2{display:flex;align-items:center;justify-content:space-between;width:100%;min-height:46px;margin:-4px 0 0;padding:0 2px;border:0;background:none;color:var(--accent);font:inherit;font-weight:700}.back2 span{font-weight:400;font-size:14px;color:var(--mute)}
+.rt .scene{height:150px}.hero.ev .evh h2.long{font-size:29px}.mate{display:flex;align-items:center;gap:10px;padding:10px 16px;color:#fff;background:var(--c);border-top:2px solid #1c3157}.mate .ic{flex:none;width:18px;height:18px;fill:currentColor;color:var(--hi)}.mate b,.mate span span,.rtf b,.rtf span span{display:block}.mate b{font:700 21px/1.1 var(--head)}.mate span span{font-size:14px;margin-top:2px}
+.rtf{display:flex;align-items:center;gap:10px;padding:12px 16px 14px;color:#fff;font-size:14px}.rtf>span{flex:1}.rtf b{font-size:15px;margin-bottom:3px}.rtf i{font:700 24px/1 var(--head)}
+.also2 li{cursor:pointer}.also2 li>span{flex:1}.also2 .m{display:block}.also2 .m b{font-weight:600;color:var(--fg)}.also2 .go2{color:var(--mute)}
 .demo{flex-wrap:wrap;gap:2px 14px}.demo span{flex:1 0 100%}.demo button{min-height:40px;padding:0}
 /* key points */
 .key{padding:16px}.key>p:first-of-type,.say>b{font:700 21px/1.2 var(--head);text-wrap:balance}
@@ -279,7 +283,7 @@ try{setTheme(JSON.parse(localStorage.getItem("theme")))}catch(e){}</script></hea
 <section id="wkend" hidden></section>
 <section id="news" hidden><h2>News</h2><div id="newslist"></div></section>
 <section id="all" hidden><div id="allcards"></div></section>
-<section id="settings" hidden><h2>Settings</h2><h2 id="lookH">Light or dark</h2><nav id="look" aria-labelledby="lookH"><button data-look="">Phone</button><button data-look="light">Light</button><button data-look="dark">Dark</button></nav><p class="m">Phone follows your phone's own light or dark setting.</p><h2>Your Home page</h2><details id="myseries"><summary>Homepage editor</summary><p class="m">Choose which series show on your Home page. They also show in Favourites and first in Categories.</p><div id="picks"></div></details><div id="install" hidden><h2>Put it on your phone</h2><p class="m">Opens from your home screen, so you don't need the link. It also opens with poor signal, showing the last results it loaded.</p><button class="card go" data-get aria-expanded="false">Get the app</button><div class="how" hidden></div></div><div id="example" hidden><h2>Race day example</h2><p class="m">On a race weekend, Home changes to show what's on, what's next and who to watch. Pick an example to see it.</p><label for="demo">Example</label><select id="demo"></select></div><div id="privacy" hidden><h2>Visitor counting</h2><p class="m">We count visits, pages opened, and taps on things like stars and tickets, so we know what fans use. The counting service, GoatCounter, also notes the browser, screen size and rough location. No name, account or cookie is used. Your phone remembers when you first visited, so we can count how many people come back.</p><label class="pick"><input type="checkbox" id="countMe"><span>Count my visits</span></label></div><h2>About the data</h2><p>Standings are the 2026 totals, and each page names its source. Improved Production NSW is not final yet. News updates by itself every few hours. Results, standings and dates are added by hand.</p><p>2026 race results for Supercars, Super2, Carrera Cup, GR Cup, V8 SuperUtes, Trans Am, GT World Challenge, GT4 Australia, Aussie Racing Cars, TA2, Mustang Cup, Porsche Sprint Challenge and Formula Ford, the Bathurst 12 Hour, and the 2027 entry lists, come from <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/2026_Supercars_Championship">Wikipedia</a> contributors and are reused under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p><p>Paddock PI is a prototype and not an official app.</p></section>
+<section id="settings" hidden><h2>Settings</h2><h2 id="lookH">Light or dark</h2><nav id="look" aria-labelledby="lookH"><button data-look="">Phone</button><button data-look="light">Light</button><button data-look="dark">Dark</button></nav><p class="m">Phone follows your phone's own light or dark setting.</p><h2>Your Home page</h2><details id="myseries"><summary>Homepage editor</summary><p class="m">Choose which series come first on your Home page. They also show in Favourites and first in Categories.</p><div id="picks"></div></details><div id="install" hidden><h2>Put it on your phone</h2><p class="m">Opens from your home screen, so you don't need the link. It also opens with poor signal, showing the last results it loaded.</p><button class="card go" data-get aria-expanded="false">Get the app</button><div class="how" hidden></div></div><div id="example" hidden><h2>Race day example</h2><p class="m">On a race weekend, Home changes to show what's on, what's next and who to watch. Pick an example to see it.</p><label for="demo">Example</label><select id="demo"></select></div><div id="privacy" hidden><h2>Visitor counting</h2><p class="m">We count visits, pages opened, and taps on things like stars and tickets, so we know what fans use. The counting service, GoatCounter, also notes the browser, screen size and rough location. No name, account or cookie is used. Your phone remembers when you first visited, so we can count how many people come back.</p><label class="pick"><input type="checkbox" id="countMe"><span>Count my visits</span></label></div><h2>About the data</h2><p>Standings are the 2026 totals, and each page names its source. Improved Production NSW is not final yet. News updates by itself every few hours. Results, standings and dates are added by hand.</p><p>2026 race results for Supercars, Super2, Carrera Cup, GR Cup, V8 SuperUtes, Trans Am, GT World Challenge, GT4 Australia, Aussie Racing Cars, TA2, Mustang Cup, Porsche Sprint Challenge and Formula Ford, the Bathurst 12 Hour, and the 2027 entry lists, come from <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/2026_Supercars_Championship">Wikipedia</a> contributors and are reused under <a target="_blank" rel="noopener" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p><p>Paddock PI is a prototype and not an official app.</p></section>
 <section id="profile" hidden></section>
 <section id="round" hidden></section>
 <div id="cat" hidden>
@@ -679,7 +683,7 @@ ${main?`<h2 class="sup" style="--c:var(--navy)">The ${name.replace("Bathurst ","
 /* light, dark, or whatever the phone is set to */
 const showLook=()=>[...$("look").children].forEach(b=>b.setAttribute("aria-pressed",b.dataset.look===load("theme","")));
 $("look").onclick=e=>{const b=e.target.closest("[data-look]");if(!b)return;save("theme",b.dataset.look);setTheme(b.dataset.look);showLook()};showLook();
-$("wkend").onclick=e=>{if(boardTap(e))return;const j=e.target.closest("[data-jump]");if(j){scrollTo(0,$("at-"+j.dataset.jump).getBoundingClientRect().top+scrollY-$("top").offsetHeight-8);return}const z=e.target.closest("[data-ss]"),g=e.target.closest("[data-go]");if(z){const y=scrollY;setFav(z.dataset.ss);weekendPage(here());scrollTo(0,y)}else if(g)go(g.dataset.go)};
+$("wkend").onclick=e=>{if(dayTap(e))return;const j=e.target.closest("[data-jump]");if(j){scrollTo(0,$("at-"+j.dataset.jump).getBoundingClientRect().top+scrollY-$("top").offsetHeight-8);return}const z=e.target.closest("[data-ss]"),g=e.target.closest("[data-go]");if(z){const y=scrollY;setFav(z.dataset.ss);weekendPage(here());scrollTo(0,y)}else if(g)go(g.dataset.go)};
 /* end track guides */
 /* the 12 Hour starts before sunrise: first light and headlights */
 const dawn=id=>`<linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1a3a"/><stop offset=".4" stop-color="#3a4a86"/><stop offset=".6" stop-color="#b8625f"/><stop offset=".8" stop-color="#f2b07c"/></linearGradient><radialGradient id="${id}s"><stop offset="0" stop-color="#ffe9b8"/><stop offset="1" stop-color="#ffb870" stop-opacity="0"/></radialGradient><linearGradient id="${id}h"><stop offset="0" stop-color="#fff3c4" stop-opacity=".75"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></linearGradient>`;
@@ -768,7 +772,7 @@ return (cut&&i===cut?`<li class="cut"><b>Finals</b> The ${cut} drivers above rac
 const card=(c,cls="")=>{const sub=R[c].card;return `<button class="ser" style="--c:${col(c)}" data-c="${c}"><span class="name">${c}</span><span class="m">${sub.replace(": ",":<br>")}</span>${art(c)}${cls||mine.includes(c)?STAR:""}</button>`};
 const driverCard=(c,i,sub,cls="")=>{const d=C[c][i];return `<button class="card ${cls}" data-c="${c}" data-i="${i}">${plate(d,c)}<span><span class="name">${d.name}</span>${sub}</span></button>`};
 function page(p){requestAnimationFrame(()=>document.documentElement.style.setProperty("--th",$("top").offsetHeight+"px"));["favs","all","settings","cat","profile","round","event","track","calendar","wkend","search","day","news"].forEach(x=>$(x).hidden=x!==p);
-[["goDay","day"],["goFind","search"],["goNews","news"],["goFav","favs"],["goAll","all"],["goSet","settings"]].forEach(([b,v])=>$(b).setAttribute("aria-current",p===v?"page":"false"));
+[["goDay","day"],["goFind","search"],["goNews","news"],["goFav","favs"],["goAll","all"],["goSet","settings"]].forEach(([b,v])=>$(b).setAttribute("aria-current",p===v||p==="event"&&v==="day"?"page":"false"));
 $("share").hidden=["favs","search","settings","event"].includes(p);$("share").textContent=p==="day"?"Share Paddock PI with a friend":"Share this page";
 const s=p==="cat"||p==="profile"||p==="round";
 document.documentElement.style.setProperty("--s",s?col(cat):"var(--navy)");
@@ -980,9 +984,10 @@ const calLink=([a,b,v,x],cls="tix")=>APPLE?`<a class="${cls}" data-cal href="htt
 const EVENTS=window.EVENTS||[],DEMO=window.DEMO||[];let demo=-1,ahead=0;
 const clock=()=>demo>=0?new Date(+new Date(DEMO[demo][1])+ahead*6e4):new Date();
 /* a 2027 race weekend that is on but has no session times yet still gets a page: its categories and who to watch */
-const bare=r=>({id:guideId(r),name:evName(r),place:evAt(r).slice(0,-3),round:r,offset:"",sessions:[],days:Array.from({length:Math.round((when(r[1])-when(r[0]))/864e5)},(_,i)=>{const d=when(r[0]);d.setDate(d.getDate()+i);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`})});
-const events=()=>{const l=demo>=0&&DEMO[demo][2]?[DEMO[demo][2]]:[...EVENTS],now=clock();l.forEach(e=>{if(e.first)e.round=ROUNDS.find(r=>r[0]===e.first&&r[2]===e.venue)});
-return[...l,...ROUNDS.filter(r=>when(r[0])<=now&&now<when(r[1])&&hasGuide(r)&&!r[3].includes(B12)&&!l.some(e=>e.round===r)&&!(demo>=0)).map(bare)]};
+const roundId=r=>"weekend-"+r[0]+"-"+slug(r[2]);
+const bare=r=>({id:roundId(r),name:evName(r),place:evAt(r).slice(0,-3),round:r,offset:"",sessions:[],days:Array.from({length:Math.round((when(r[1])-when(r[0]))/864e5)},(_,i)=>{const d=when(r[0]);d.setDate(d.getDate()+i);return`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`})});
+const events=()=>{const l=demo>=0&&DEMO[demo][2]?[].concat(DEMO[demo][2]):[...EVENTS],now=clock();l.forEach(e=>{if(e.first)e.round=ROUNDS.find(r=>r[0]===e.first&&r[2]===e.venue)});
+return[...l,...ROUNDS.filter(r=>when(r[0])<=now&&now<when(r[1])&&!l.some(e=>e.round===r)).map(bare)]};
 const at=(e,d,t)=>new Date(e.days[d]+"T"+t+":00"+e.offset),hm=d=>d.toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"});
 /* races run one lap past the clock, so allow three minutes. Where only the running order is known, sessions have no times */
 const sess=e=>e.sessions.map(([d,a,b,c,n,r],i)=>({i,day:d,from:a&&at(e,d,a),end:a&&at(e,d,b),to:a&&new Date(+at(e,d,b)+(n.startsWith("Race ")?18e4:0)),c,n,r}));
@@ -1003,21 +1008,23 @@ const dayName=(e,d,o={weekday:"long"})=>new Date(e.days[d]+"T12:00:00").toLocale
 const timeline=(l,m,solo)=>`<ol class="tl">${l.map(s=>{const on=m.on.includes(s),st=on?"on":m.done(s)?"done":"",t=C[s.c]?"button":"div";
 return`<li class="${st}" style="--c:${tint(s.c)}"><${t} ${C[s.c]?`data-bc="${s.c}"`:""}><span class="t">${s.from?hm(s.from):m.all.filter(q=>q.day===s.day).indexOf(s)+1}</span><i></i><span>${solo?`<b>${s.n}</b>`:`<b>${label(s.c)}</b> ${s.n}`}${on?' <strong class="live">On now</strong>':st?' <span role="img" aria-label="finished">✓</span>':""}</span></${t}></li>`}).join("")}</ol>`;
 const dayOf=(e,now)=>e.days.filter((_,i)=>at(e,i,"00:00")<=now).length;
-const evTop=(e,m)=>`<div class="evh"><h2>${e.name}</h2><p>${dayName(e,m.day)}, day ${m.day+1} of ${e.days.length}${!e.place||e.place===e.name.split(" ")[0]?"":" · "+e.place}</p></div>`;
+const evTop=(e,m)=>`<div class="evh"><h2${e.name.length>19?' class="long"':""}>${e.name}</h2><p>${dayName(e,m.day)}, day ${m.day+1} of ${e.days.length}${!e.place||e.place===e.name.split(" ")[0]?"":" · "+e.place}</p></div>`;
 /* At the track: one page for a race weekend while it is on. A bar of categories stays under the header, so one tap moves between them.
    bcat is the category showing, "" for everything. bday is the day picked in the running order. */
 let bcat="",bday=-1,bid="";
+const up=(m,c)=>m.all.find(s=>s.c===c&&!m.done(s)&&!m.on.includes(s));
 function board(e,now){if(bid!==e.id){bid=e.id;bcat="";bday=-1}const m=moment(e,now),cs=catsOf(e);if(!cs.includes(bcat))bcat="";const d=bday<0?m.day:bday,none=!e.sessions.length;
-const up=c=>m.all.find(s=>s.c===c&&!m.done(s)&&!m.on.includes(s)),state=c=>{if(none)return"";if(m.on.some(s=>s.c===c))return"On now";const s=up(c);return!s?"Finished":s.day>m.day?dayName(e,s.day):s.from?hm(s.from):s===m.next?"Next":"Later today"};
+const state=c=>{if(none)return"";if(m.on.some(s=>s.c===c))return"On now";const s=up(m,c);return!s?"Finished":s.day>m.day?dayName(e,s.day):s.from?hm(s.from):s===m.next?"Next":"Later today"};
 const bar=`<nav class="bbar" aria-label="Categories at this event"><button data-bc="" aria-pressed="${!bcat}"><b>All</b>${none?"":"<span>Today</span>"}</button>${cs.map(c=>`<button data-bc="${c}" style="--c:${col(c)}" aria-pressed="${c===bcat}"><b>${mine.includes(c)?STAR:""}${label(c)}</b>${none?"":`<span>${state(c)}</span>`}</button>`).join("")}</nav>`;
 const note=e.made?'<p class="m made">Example only. These sessions and times are made up.</p>':"",src=`<p class="m">${e.src||"Session times aren't out yet, or can't be shared here."}${m.timed&&!none?" Races can run early or late. Times are in your phone's time zone.":""}</p>`;
 const keep=!m.timed&&m.today.length?`<div class="keep"><span>${!m.mark?"No times published. Tap Start when the first session begins.":m.mark<=m.today.length?"Tap Next when this session ends, to keep your place.":"That was the last session today."}</span>${m.mark?'<button data-step="-1">Back</button>':""}${m.mark<=m.today.length?`<button data-step="1">${!m.mark?"Start":m.mark===m.today.length?"Finish":"Next ›"}</button>`:""}</div>`:"";
-let h=`<div class="bd">${bar}${note}`;
-if(bcat){const c=bcat,on=m.on.find(s=>s.c===c),nx=up(c),l=m.all.filter(s=>s.c===c),w=watch(m,c,now),[about,boxes]=e.round?atWeekend(c,e.round):[ABOUT[c]||"",[]];
+const other=events().filter(q=>q!==e&&isOn(q,now)).length;
+let h=`${other?`<button class="back2" data-all>‹ All tracks <span>${other} more racing today</span></button>`:""}<div class="bd">${bar}${note}`;
+if(bcat){const c=bcat,on=m.on.find(s=>s.c===c),nx=up(m,c),l=m.all.filter(s=>s.c===c),w=watch(m,c,now),[about,boxes]=e.round?atWeekend(c,e.round):[ABOUT[c]||"",[]];
 h+=`<div class="hero ev">${on?line(on,now,"On now","div"):""}${nx?line(nx,now,nx.day>m.day?`Next, on ${dayName(e,nx.day)}`:"Next","div"):""}${on||nx?"":`<div class="now" style="--c:${col(c)}"><span class="name">${label(c)}</span><b>${none?"Racing here this weekend":"Finished for this event"}</b></div>`}</div>
 ${w||(boxes.length?"<h2>Who to watch</h2>"+boxes.join(""):"")}<h2>What it is</h2><p>${about}</p>${l.length?`<h2>${label(c)} sessions</h2>${e.days.map((_,i)=>[i,l.filter(s=>s.day===i)]).filter(([i,x])=>x.length&&i>=m.day).map(([i,x])=>`<p class="tld">${i===m.day?"Today":dayName(e,i)}</p>${timeline(x,m,true)}`).join("")}`:""}<button class="card go" data-go="${toSeries(c)}">${C[c].length?"Ladder and results":"Dates"} ›</button>`}
 else{const s=m.on.find(s=>C[s.c])||(m.next&&m.next.day===m.day&&C[m.next.c]?m.next:null),c=s&&s.c,w=c&&(watch(m,c,now)||(e.round?atWeekend(c,e.round)[1].slice(0,1).map(b=>`<h2>Who to watch in ${label(c)}</h2>${b}`).join(""):""));
-h+=`<div class="hero ev"><div class="scene">${scene([...new Set([...m.on,m.next].filter(Boolean).map(s=>s.c).concat(cs))].filter(c=>C[c]),e.round?e.round[2]:"")}${evTop(e,m)}</div>${m.on.map(s=>line(s,now,"On now")).join("")}${m.next?line(m.next,now,m.next.day>m.day?"Next, on "+dayName(e,m.next.day):m.on.length||m.timed||m.mark?"Up next":"First up"):m.on.length||none?"":'<div class="now"><b>Racing has finished for this event.</b></div>'}${none?`<div class="now"><b>${cs.length} categor${cs.length>1?"ies":"y"} racing here</b><span>The running order isn't in the app yet. Tap a category above to see who to watch.</span></div>`:""}</div>${keep}${w?w+`<button class="card go" data-bc="${c}">More on ${label(c)} ›</button>`:""}`;
+h+=`<div class="hero ev"><div class="scene">${scene([...new Set([...m.on,m.next].filter(Boolean).map(s=>s.c).concat(cs))].filter(c=>C[c]),e.round?e.round[2]:"")}${evTop(e,m)}</div>${m.on.map(s=>line(s,now,"On now")).join("")}${m.next?line(m.next,now,m.next.day>m.day?"Next, on "+dayName(e,m.next.day):m.on.length||m.timed||m.mark?"Up next":"First up"):m.on.length||none?"":'<div class="now"><b>Racing has finished for this event.</b></div>'}${none?cs.every(c=>c===SR)?'<div class="now"><b>State-level racing</b><span>The categories at this one aren\'t listed yet.</span></div>':`<div class="now"><b>${cs.length} categor${cs.length>1?"ies":"y"} racing here</b><span>The running order isn't in the app yet. Tap a category above to see who to watch.</span></div>`:""}</div>${keep}${w?w+`<button class="card go" data-bc="${c}">More on ${label(c)} ›</button>`:""}`;
 if(none&&e.round)h+=cs.map(c=>{const b=atWeekend(c,e.round);return`<h2>${label(c)}</h2>${b[1][0]||`<p>${b[0]}</p>`}<button class="card go" data-bc="${c}">More on ${label(c)} ›</button>`}).join("");
 if(!none)h+=`<h2>Running order</h2><nav>${e.days.map((_,i)=>`<button data-bday="${i}" aria-pressed="${i===d}">${i===m.day?"Today":dayName(e,i,{weekday:"short"})}</button>`).join("")}</nav>${timeline(m.all.filter(s=>s.day===d),m)}`}
 if(e.round)h+=trackBtn(e.round[2],"card go");
@@ -1030,17 +1037,33 @@ else if(d){bday=+d.dataset.bday;redraw();scrollTo(0,y)}
 else if(p){const ev=events().find(q=>q.id===bid),m=moment(ev,clock()),s=load("place",{});s[bid+m.day]=Math.max(0,m.mark+ +p.dataset.step);save("place",s);redraw();scrollTo(0,y)}
 else if(z){setFav(z.dataset.ss);redraw();scrollTo(0,y)}
 else if(g)go(g.dataset.go);else if(n)byNum(n);else return false;return true}
-function eventPage(id){const e=events().find(e=>e.id===id);if(!e){page("day");return}$("event").innerHTML=board(e,clock());page("event")}
-/* events on now that a followed series races at. One: Home opens straight on it. Several: one card each */
-const liveNow=()=>{const now=clock();return events().filter(e=>isOn(e,now)&&catsOf(e).some(follows))};
-function raceNow(){const now=clock(),es=liveNow();if(!es.length)return"";if(es.length===1)return board(es[0],now);
-/* events with a followed series first, then whichever has the next session soonest */
-const ms=es.map(e=>[e,moment(e,now)]),soon_=m=>+((m.on[0]||m.next||{}).from||9e15);ms.sort(([a,x],[b,y])=>catsOf(b).some(c=>mine.includes(c))-catsOf(a).some(c=>mine.includes(c))||soon_(x)-soon_(y));
-return`<h2>On this weekend</h2><p class="m">Tap the one you're at, or the one you're watching.</p>${ms.map(([e,m])=>`<div class="hero ev" role="button" tabindex="0" data-ev="${e.id}"><div class="scene">${scene(catsOf(e),e.round?e.round[2]:"")}${evTop(e,m)}</div>${m.on.map(s=>line(s,now,"On now","div")).join("")}${m.next?line(m.next,now,"Up next","div"):""}<p class="more">${catsOf(e).map(label).join(", ")} ›</p></div>`).join("")}`}
+function eventPage(id){const e=events().find(e=>e.id===id);if(!e){if(id.startsWith("weekend-"))weekendPage(id);else page("day");return}$("event").innerHTML=demoPick()+board(e,clock());page("event")}
+/* Home on a race day: a card for each track with a favourite, then the other tracks in a short list.
+   ALSO turns that short list off, here and under the next race weekend, so Home goes back to favourites only. */
+const ALSO=true;
+/* what a favourite series or driver does next at an event, soonest first */
+function favsAt(e,m){const none=!e.sessions.length,say=c=>{const s=m.on.find(s=>s.c===c),n=up(m,c);return none?"":s?`${s.n} on now`:!n?"Finished here":n.day>m.day?`${n.n}, ${dayName(e,n.day)}`:n.from?`${n.n} at ${hm(n.from)}`:`${n.n}, ${n===m.next?"next":"later today"}`};
+const at_=c=>{const s=m.on.find(s=>s.c===c),n=up(m,c);return s?-1:n?m.all.indexOf(n):1e6},cs=catsOf(e),drv=e.round?e.round[3].flatMap(c=>yours(c,e.round).map(q=>({c,name:q[2][0],sure:/racing|co-driver/.test(q[0])}))):[];
+return[...drv.map(d=>({c:d.c,t:d.name,s:[label(d.c),say(d.c),d.sure?"":"2027 entry not confirmed"].filter(Boolean).join(" · ")})),...cs.filter(c=>mine.includes(c)&&!drv.some(d=>d.c===c)).map(c=>({c,t:label(c),s:say(c)}))].sort((a,b)=>at_(a.c)-at_(b.c))}
+const openEv=e=>e.round&&e.round[3].includes(B12)?`data-guide="${toSeries(B12)}"`:`data-ev="${e.id}"`;
+const nowText=(e,m)=>!e.sessions.length?"":[m.on.length?"On now: "+m.on.map(s=>`${label(s.c)} ${s.n}`).join(", "):"",m.next?`${m.next.day>m.day?dayName(e,m.next.day):"Next"}: ${label(m.next.c)} ${m.next.n}${m.next.from?", "+hm(m.next.from):""}`:""].filter(Boolean).join(" · ")||"Racing has finished here";
+const nameList=cs=>cs.every(c=>c===SR)?"State-level racing, categories not listed yet":cs.map(label).join(", ");
+function dayCard([e,m,f]){const now=m.on.some(s=>f.some(x=>x.c===s.c))?"":nowText(e,m);return`<div class="hero ev rt" role="button" tabindex="0" ${openEv(e)}><div class="scene">${scene([...new Set([...m.on.map(s=>s.c),...f.map(x=>x.c),...catsOf(e)])].filter(c=>C[c]),e.round?e.round[2]:"")}${evTop(e,m)}</div>${f.slice(0,3).map(x=>`<div class="mate" style="--c:${tint(x.c)}">${STAR}<span><b>${x.t}</b>${x.s?`<span>${x.s}</span>`:""}</span></div>`).join("")}<div class="rtf"><span>${now?`<b>${now}</b>`:""}<span>${f.length>3?`${f.length-3} more favourite${f.length>4?"s":""} here. `:""}${nameList(catsOf(e))}</span></span><i>›</i></div></div>`}
+const alsoRow=(go,name,sub,extra)=>`<li ${go}><span><button class="name evname">${name}</button><span class="m">${sub}</span>${extra?`<span class="m"><b>${extra}</b></span>`:""}</span><b class="go2">›</b></li>`;
+const also=(title,rows)=>rows.length?`<h2>${title}</h2><ol class="dates also2">${rows.join("")}</ol>`:"";
+/* everything on today, split into cards and the short list */
+function today(){const now=clock(),l=events().filter(e=>isOn(e,now)).map(e=>{const m=moment(e,now);return[e,m,favsAt(e,m)]}),state=e=>e.round&&e.round[3].every(local)?1:0,none=!mine.length&&!fav.length,soon_=m=>+((m.on[0]||m.next||{}).from||9e15);
+l.sort(([a,x],[b,y])=>state(a)-state(b)||soon_(x)-soon_(y));
+const main=l.filter(([e,,f])=>f.length||none&&!state(e));return{l,main,rest:l.filter(x=>!main.includes(x))}}
+/* the event someone opened today stays on Home until they go back to all tracks, or the day ends */
+const pinned=()=>{const p=load("atTrack",0);return p&&p.day===clock().toDateString()&&events().find(e=>e.id===p.id&&isOn(e,clock()))},unpin=()=>{try{localStorage.removeItem("atTrack")}catch(e){}};
+function raceNow(){const now=clock(),p=pinned();if(p)return board(p,now);const{l,main,rest}=today();
+if(l.length===1&&main.length&&!(l[0][0].round&&l[0][0].round[3].includes(B12)))return board(l[0][0],now);
+return(main.length?`<h2>${rest.length&&(mine.length||fav.length)?"Your racing today":"Racing today"}</h2>${l.some(x=>x[0].made)?'<p class="m made">Example only. The tracks and categories are real, but these sessions and times are made up.</p>':""}${main.map(dayCard).join("")}`:"")+(ALSO?also(main.length?"Also racing today":"Racing today",rest.map(([e,m])=>alsoRow(openEv(e),e.name,nameList(catsOf(e)),nowText(e,m)))):"")}
 /* race-day example, chosen in Settings; Home only carries a line saying it is on, with a way out */
 const demoPick=()=>demo<0?"":`<div class="demo"><span>Example: ${DEMO[demo][0]}, ${clock().toLocaleTimeString("en-AU",{hour:"numeric",minute:"2-digit"})}</span><button data-ahead="-15" aria-label="15 minutes earlier">−15 min</button><button data-ahead="15" aria-label="15 minutes later">+15 min</button><button data-demo-off>Turn off</button></div>`;
-if(DEMO.length){$("example").hidden=false;$("demo").innerHTML=`<option value="-1">Off</option>`+DEMO.map(([t],i)=>`<option value="${i}">${t}</option>`).join("");$("demo").onchange=e=>{demo=+e.target.value;ahead=0;bcat="";bday=-1;if(demo>=0)go("home")}}
-setInterval(()=>{if(demo<0&&!document.hidden&&document.querySelector("main>section:not([hidden]) .bd")){const y=scrollY;redraw();scrollTo(0,y)}},3e4);
+if(DEMO.length){$("example").hidden=false;$("demo").innerHTML=`<option value="-1">Off</option>`+DEMO.map(([t],i)=>`<option value="${i}">${t}</option>`).join("");$("demo").onchange=e=>{demo=+e.target.value;ahead=0;bcat="";bday=-1;unpin();if(demo>=0)go("home")}}
+setInterval(()=>{if(demo<0&&!document.hidden&&document.querySelector("main>section:not([hidden]) :is(.bd,.rt,.also2)")){const y=scrollY;redraw();scrollTo(0,y)}},3e4);
 const seat=name=>{const g=next27(name);return g?`<span class="m" style="display:block">2027: ${g[0]} ${g[1]?"#"+g[1]:""}, ${g[3]}</span>`:""};
 /* the series Home shows from a race weekend, and the weekends still to come: ticked series only, or all when none is ticked */
 const anySeries=()=>!SERIES().some(c=>mine.includes(c)),seen=r=>anySeries()?r[3]:r[3].filter(c=>mine.includes(c));
@@ -1063,13 +1086,13 @@ function gotApp(){save("gotApp",true);ask=null;getShow()}
 /* a starred driver from a ticked series may race somewhere else first, such as the 12 Hour. Only confirmed 2027 entries count */
 const entered=name=>[...(entry12(name)?[B12]:[]),...(C[SS].some(d=>plain(d.name)===plain(name))?[SS]:[]),...Object.keys(GRID).filter(c=>GRID[c].some(g=>plain(g[1])===plain(name)))];
 function sooner(n){if(anySeries())return"";const by=new Map();fav.map(nameOf).forEach(name=>{const all=entered(name);if(![...all,...drives(name).filter(x=>x.c!==CO).map(x=>root(x.c))].some(c=>mine.includes(c)))return;
-const w=ROUNDS.find(r=>when(r[1])>new Date()&&r[3].some(c=>all.includes(c)));if(w&&w[0]<n[0])by.set(w,[...(by.get(w)||[]),name])});
-return[...by].map(([w,names])=>{const days=Math.ceil((when(w[0])-new Date())/864e5),c=entered(names[0]).find(c=>w[3].includes(c));
+const w=ROUNDS.find(r=>when(r[1])>clock()&&r[3].some(c=>all.includes(c)));if(w&&w[0]<n[0])by.set(w,[...(by.get(w)||[]),name])});
+return[...by].map(([w,names])=>{const days=Math.ceil((when(w[0])-clock())/864e5),c=entered(names[0]).find(c=>w[3].includes(c));
 return`<button class="card soon" data-go="${names.length>1?toSeries(c):driverPage(c,names[0])}">${STAR}<span><span class="name">${names.length>2?`${names.length} of your drivers race`:names.join(" and ")+(names.length>1?" race":" races")} sooner</span><span class="m">${evName(w)}, ${days>0?`in ${days} day${days>1?"s":""}`:"on now"} ›</span></span></button>`}).join("")}
 function raceDay(){const now=clock(),picked=SERIES().filter(c=>mine.includes(c)),any=!picked.length;
-const on=liveNow().map(e=>e.round),left=coming().filter(r=>!on.includes(r)),n=left[0];
-const live=raceNow(),get=getBar();let h=demoPick()+(live?live+get:get)+(live?"<h2>After this</h2>":"");
-if(live&&bcat){$("day").innerHTML=demoPick()+live;return}
+const left=coming().filter(r=>when(r[0])>now||r[3].includes(B12)&&!ALSO),n=left[0];
+const live=raceNow(),get=getBar();let h=demoPick()+(live?live+get:get)+(live?"<h2>After today</h2>":"");
+if(live.includes('class="bd"')){$("day").innerHTML=demoPick()+live;return}
 if(n){const days=Math.ceil((when(n[0])-now)/864e5),mates=[];
 seen(n).flatMap(racers).forEach(c=>C[c].forEach((d,i)=>{if(isFav(d.name)&&!mates.some(q=>plain(q[2].name)===plain(d.name)))mates.push([c,i,d])}));
 const big=seen(n).includes(B12);if(big)fav.map(nameOf).forEach(m=>{const e=entry12(m);if(!e)return;const at=mates.findIndex(q=>plain(q[2].name)===plain(m));if(at>=0)mates.splice(at,1);mates.push([B12,-1,{name:m,num:e[1]}])});
@@ -1077,8 +1100,11 @@ h+=(any&&!fav.length&&!live?'<p class="m hello">See who\'s racing next and who t
 <dl><div><dt>${mates.length>1?"Your drivers":"Your driver"}</dt><dd>${mates.length?mates.slice(0,3).map(([c,i,d])=>i<0?`<button data-d12="${esc(d.name)}">${plate(d,c)}<span><span class="name">${d.name}</span><span class="m">12 Hour: ${seat12(d.name).replace(/^#\S+ /,"")}</span></span></button>`:`<button data-c="${c}" data-i="${i}">${plate(d,c)}<span><span class="name">${d.name}</span><span class="m">${c} · ${posOf(c,i)===""?rkText(c,i):rk(c,i)+" in 2026"+(R[c].final?"":" so far")}</span>${seat(d.name)}</span></button>`).join("")+(mates.length>3?`<button data-favs>See all ${mates.length} favourites ›</button>`:""):'<button data-star>Star a driver to see them here ›</button>'}</dd></div>
 <div><dt>First session</dt><dd>Time not added yet</dd></div></dl>${big?`<button class="cal" style="margin-bottom:10px" data-t12>Who to watch ›</button>`:guideBtn(n,"cal")}<div class="pair">${tixLink(n,"cal")}${calLink(n,"cal")}</div>${trackBtn(n[2],"cal")}${n[3].includes(B12)?`<p class="also">Also racing that weekend</p>${supCards()}`:""}</div>`}
 else h+=ROUNDS.every(r=>when(r[1])<=new Date())?"<h2>The 2027 season is over</h2><p>Results and points are still in Categories.</p>":"<p>No more 2027 dates are listed for your series.</p>";
-h+=any?'<button class="card" data-pick><span><span class="name">Choose your series ›</span><span class="m">Home will then show only the racing you follow.</span></span></button>':"<h2>My series</h2>"+picked.map(c=>card(c)).join("")+'<button class="link" data-pick>Edit homepage ›</button>';
-if(left.length>1)h+="<h2>Coming up</h2>"+left.slice(1,4).map(r=>`<div class="card" ${openAt(r)}><span>${evBtn(r)}<span class="m">${evAt(r)}${span(r[0],r[1])}${when(r[0])<=new Date()?" · On now":""}</span>${chips(seen(r))}<div class="links">${guideBtn(r,"tix")||trackBtn(r[2],"tix")}${tixLink(r)}${hasGuide(r)?"":calLink(r)}</div></span></div>`).join("");
+const same=n?ROUNDS.filter(r=>r!==n&&r[0]<n[1]&&r[1]>n[0]&&when(r[0])>now):[];
+if(ALSO)h+=also("Also racing that weekend",same.map(r=>alsoRow(openAt(r),evName(r),`${evAt(r)}${span(r[0],r[1])}`,nameList(merge(r[3])))));
+h+=any?'<button class="card" data-pick><span><span class="name">Choose your series ›</span><span class="m">Home will then put the racing you follow first.</span></span></button>':"<h2>My series</h2>"+picked.map(c=>card(c)).join("")+'<button class="link" data-pick>Edit homepage ›</button>';
+const later=left.slice(1).filter(r=>!ALSO||!same.includes(r)).slice(0,3);
+if(later.length)h+="<h2>Coming up</h2>"+later.map(r=>`<div class="card" ${openAt(r)}><span>${evBtn(r)}<span class="m">${evAt(r)}${span(r[0],r[1])}${when(r[0])<=new Date()?" · On now":""}</span>${chips(seen(r))}<div class="links">${guideBtn(r,"tix")||trackBtn(r[2],"tix")}${tixLink(r)}${hasGuide(r)?"":calLink(r)}</div></span></div>`).join("");
 h+='<button class="card go" data-calendar>Full 2027 calendar ›</button>';
 $("day").innerHTML=h}
 function news(){$("newslist").innerHTML=NEWS.filter(x=>/^https:\/\//.test(x[3])).map(([d,t,src,u],i)=>`<a class="card" target="_blank" rel="noopener" href="${esc(u)}"><span><b>${esc(t)}</b><span class="m">${esc(src)}${d==="2027"?"":" · "+esc(d)} ›</span></span></a>`).join("")+`<p class="m">${esc(newsNote)}</p>`}
@@ -1101,10 +1127,15 @@ const t=e.target.closest("[data-t]");if(t)[0,1].forEach(k=>{$("t"+k).hidden=k!=t
 $("ladder").onclick=e=>{const p=e.target.closest("[data-p]");if(p){go(toDriver(cat,+p.dataset.p));return}
 const s=e.target.closest("[data-n]");if(s){const f=setFav(s.dataset.n);s.setAttribute("aria-pressed",f);s.parentElement.classList.toggle("f",f)}};
 const byNum=b=>go(toDriver(b.dataset.c,C[b.dataset.c].findIndex(d=>d.id===b.dataset.num)));
-$("event").onclick=boardTap;
+$("event").onclick=e=>dayTap(e);
 /* the nearest thing under the finger wins, so a series label or ticket link works inside a tappable card */
 document.addEventListener("click",e=>{const b=e.target.closest("a,[data-ser],[data-guide],[data-track],[data-calendar]"),d=b&&b.dataset;if(!b||b.tagName==="A")return;if(d.ser)go(d.ser);else if(d.guide)d.guide===toSeries(B12)?go12():go(d.guide);else if(d.track)go("track-"+d.track);else go("calendar")});
-$("day").onclick=e=>{if(boardTap(e))return;const t=e.target,later=t.closest("[data-ahead]"),n=t.closest("[data-num]"),v=t.closest("[data-ev]");if(later){ahead+=+later.dataset.ahead;const y=scrollY;redraw();scrollTo(0,y)}else if(t.closest("[data-demo-off]")){demo=-1;$("demo").value="-1";raceDay()}else if(n)byNum(n);else if(v)go("event-"+v.dataset.ev);else if(t.closest("[data-sup]"))goSup(t.closest("[data-sup]").dataset.sup);else if(t.closest("[data-go]"))go(t.closest("[data-go]").dataset.go);else if(t.closest("[data-t12]"))go12();else if(t.closest("[data-pick]")){$("myseries").open=true;go("my-settings")}else if(t.closest("[data-star]"))pickDriver();else if(t.closest("[data-favs]"))go("favourites");else openHit(e)};
+/* the example's own buttons, and the way back to every track */
+function dayTap(e){const later=e.target.closest("[data-ahead]"),y=scrollY;if(later){ahead+=+later.dataset.ahead;redraw();scrollTo(0,y)}
+else if(e.target.closest("[data-demo-off]")){demo=-1;$("demo").value="-1";unpin();here()==="home"?raceDay():go("home")}
+else if(e.target.closest("[data-all]")){unpin();if(here()==="home"){raceDay();scrollTo(0,0)}else go("home")}
+else return boardTap(e);return true}
+$("day").onclick=e=>{if(dayTap(e))return;const t=e.target,n=t.closest("[data-num]"),v=t.closest("[data-ev]");if(n)byNum(n);else if(v){save("atTrack",{id:v.dataset.ev,day:clock().toDateString()});bcat="";bday=-1;go("event-"+v.dataset.ev)}else if(t.closest("[data-sup]"))goSup(t.closest("[data-sup]").dataset.sup);else if(t.closest("[data-go]"))go(t.closest("[data-go]").dataset.go);else if(t.closest("[data-t12]"))go12();else if(t.closest("[data-pick]")){$("myseries").open=true;go("my-settings")}else if(t.closest("[data-star]"))pickDriver();else if(t.closest("[data-favs]"))go("favourites");else openHit(e)};
 
 /* Every page has its own #name, so the phone's back button and shared links work.
    trail mirrors the browser history, so the header arrow can step back or, on a shared link, go up a level. */
@@ -1127,7 +1158,7 @@ else if(h==="calendar")calendar();
 else if(h.startsWith("weekend-"))weekendPage(h);
 else{page(PAGES[h]||"day");if(h==="find"){search();if(forward&&!browsing)$("q").focus();browsing=false}}}
 addEventListener("scroll",()=>{spot[trail[trail.length-1]]=scrollY},{passive:true});
-addEventListener("hashchange",()=>{moves++;const h=here(),was=forward;
+addEventListener("hashchange",()=>{moves++;const h=here(),was=forward;if(!was&&h==="home"&&/^event-/.test(trail[trail.length-1]))unpin();/* back from a track means all tracks */
 if(swapping){swapping=false;trail[trail.length-1]=h;route();return}
 if(!was&&trail[trail.length-2]===h)trail.pop();else trail.push(h);
 const y=was?0:spot[h]||0;route();forward=false;scrollTo(0,y);if(supAt)toSup()});
