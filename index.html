@@ -87,7 +87,7 @@ td.n,th.n{text-align:right}
 .hero dd button{display:flex;align-items:center;gap:10px;width:100%;padding:4px 0;border:0;background:none;color:#fff;text-align:left}
 .hero dd .plate{border:1px solid #ffffff66}
 .hero dd .m{color:#cfdaee}
-.nb{white-space:nowrap}.hello .link,td .link{min-height:0;padding:12px 0;margin:-12px 0;line-height:inherit;font-weight:600}td .link{text-align:right}#sched2>:first-child,#week>:first-child{margin-top:16px}
+.nb{white-space:nowrap}.dates.next5 .dt{width:58px}.dates.next5 .tix{display:inline-block;margin:0 0 -10px;padding:9px 16px 11px 0}.hello .link,td .link{min-height:0;padding:12px 0;margin:-12px 0;line-height:inherit;font-weight:600}td .link{text-align:right}#sched2>:first-child,#week>:first-child{margin-top:16px}
 .hero .cal{display:block;box-sizing:border-box;width:calc(100% - 32px);margin:4px 16px 16px;padding:11px;text-align:center;border-radius:8px;background:#fff;color:#1c3157;font-weight:700;text-decoration:none}
 /* key points before a race */
 .key{display:block;padding:14px}.key .top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
@@ -1114,10 +1114,10 @@ h+=(any&&!fav.length&&!live?'<p class="m hello">See who\'s racing next and who t
 else h+=ROUNDS.every(r=>when(r[1])<=new Date())?"<h2>The 2027 season is over</h2><p>Results and points are still in Categories.</p>":"<p>No more 2027 dates are listed for your series.</p>";
 const same=n?ROUNDS.filter(r=>r!==n&&r[0]<n[1]&&r[1]>n[0]&&when(r[0])>now):[];
 if(ALSO)h+=also("Also racing that weekend",same.map(r=>alsoRow(openAt(r),evName(r),`${evAt(r)}${span(r[0],r[1])}`,nameList(merge(r[3])))));
-h+=any?'<button class="card" data-pick><span><span class="name">Choose your series&nbsp;›</span><span class="m">Home will then put the racing you follow first.</span></span></button>':"<h2>My series</h2>"+picked.map(c=>card(c)).join("")+'<button class="link" data-pick>Edit homepage&nbsp;›</button>';
-const later=left.slice(1).filter(r=>!ALSO||!same.includes(r)).slice(0,3);
-if(later.length)h+="<h2>Coming up</h2>"+later.map(r=>`<div class="card" ${openAt(r)}><span>${evBtn(r)}<span class="m">${evAt(r)}${span(r[0],r[1])}${when(r[0])<=new Date()?" · On now":""}</span>${chips(seen(r))}<div class="links">${guideBtn(r,"tix")||trackBtn(r[2],"tix")}${tixLink(r)}${hasGuide(r)?"":calLink(r)}</div></span></div>`).join("");
+const later=left.slice(1).filter(r=>!ALSO||!same.includes(r)).slice(0,5);
+if(later.length)h+=`<h2>${any?"Upcoming racing":"Your upcoming racing"}</h2><ol class="dates also2 next5">${later.map(r=>`<li ${openAt(r)}><span class="dt">${days2(r)}</span><span>${evBtn(r)}<span class="m">${evAt(r)}<span class="nb">${soon(r)}</span></span>${chips(seen(r))}${tixLink(r)}</span><b class="go2">›</b></li>`).join("")}</ol>`;
 h+='<button class="card go" data-calendar>Full 2027 calendar&nbsp;›</button>';
+h+=any?'<button class="card" data-pick><span><span class="name">Choose your series&nbsp;›</span><span class="m">Home will then put the racing you follow first.</span></span></button>':"<h2>My series</h2>"+picked.map(c=>card(c)).join("")+'<button class="link" data-pick>Edit homepage&nbsp;›</button>';
 $("day").innerHTML=h}
 function news(){$("newslist").innerHTML=NEWS.filter(x=>/^https:\/\//.test(x[3])).map(([d,t,src,u],i)=>`<a class="card" target="_blank" rel="noopener" href="${esc(u)}"><span><b>${esc(t)}</b><span class="m">${esc(src)}${d==="2027"?"":" · "+esc(d)}&nbsp;›</span></span></a>`).join("")+`<p class="m">${esc(newsNote)}</p>`}
 let newsAt=0;
