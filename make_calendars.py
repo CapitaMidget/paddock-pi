@@ -1,6 +1,7 @@
 """Writes one calendar file per 2027 race weekend, for iPhones and iPads, from the dates in index.html. Runs on GitHub.
 Usage: python3 make_calendars.py <output folder>"""
 import pathlib, re, sys, unicodedata
+from datetime import datetime, timedelta
 from race_day import load
 
 def slug(text):
@@ -36,3 +37,11 @@ if __name__ == "__main__":
     for weekend in load():
         name, text = calendar(*weekend, names)
         (folder / name).write_bytes(text.encode())
+    # Overseas races: one file with the days at the circuit, and an -au one a day later for races that land the next morning in Australia
+    later = lambda day: (datetime.strptime(day, "%Y%m%d") + timedelta(1)).strftime("%Y%m%d")
+    for first, end, venue, series, title, kind, *_ in load(pattern=r"^const ABROAD=(\[.*\]);$"):
+        name, text = calendar(first, end, venue, series, {first + "|" + venue: title})
+        (folder / name).write_bytes(text.encode())
+        if kind == "next":
+            _, text = calendar(later(first), later(end), venue, series, {later(first) + "|" + venue: title})
+            (folder / name.replace(".ics", "-au.ics")).write_bytes(text.encode())
