@@ -1,6 +1,6 @@
 /* Lets the app open with poor or no signal. Always tries the network first, so an update is never held back;
    the last good copy is used when the network fails or takes more than four seconds. */
-const CACHE="paddock-pi-1",CORE=["./","results.js","world.js","news.json","manifest.webmanifest","icon-192.png"];
+const CACHE="paddock-pi-1",CORE=["./","results.js","world.js","world-tracks.js","news.json","manifest.webmanifest","icon-192.png"];
 self.addEventListener("install",e=>{self.skipWaiting();e.waitUntil(caches.open(CACHE).then(c=>Promise.allSettled(CORE.map(u=>c.add(u)))))});
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith("paddock-pi-")&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener("fetch",e=>{const r=e.request,u=new URL(r.url),font=/^fonts\.(googleapis|gstatic)\.com$/.test(u.hostname);
