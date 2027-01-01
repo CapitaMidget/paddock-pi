@@ -214,7 +214,7 @@ main nav.bbar button{flex:none;display:grid;gap:1px;min-height:50px;padding:6px 
 main nav.bbar:not(.tabs):not(.band nav) button[aria-pressed=true]{background:var(--c,var(--navy));color:#fff}.bbar [aria-pressed=true] span{color:#fff}
 .bd .now{width:100%;border:0;border-radius:0;text-align:left;font:inherit;color:#fff;min-height:0}.bd .scene,[data-ev] .scene{height:176px}.bd .hero.ev{overflow:hidden}.scene>.evh{background:linear-gradient(#0c1a3acc,#0c1a3a99 60%,#0c1a3a00);padding-bottom:26px}[data-ev]{margin-bottom:14px;overflow:hidden;cursor:pointer}[data-ev] .more{margin:0;padding:12px 16px 14px;color:#fff}
 .tl li:has(>button,>div){padding:0}.tl li>button,.tl li>div{flex:1;display:flex;gap:10px;align-items:center;min-height:48px;padding:10px 12px;border:0;border-radius:0;background:none;color:inherit;font:inherit;text-align:left}.tl [role=img]{font-weight:700}.tl .on{background:color-mix(in srgb,var(--c),transparent 88%)}
-.big .scene{height:122px!important}.hero.ev.big .evh h2{font-size:25px;margin:0;flex:1}.big .scene>.evh{display:flex;align-items:baseline;gap:10px;padding:9px 16px 16px;background:linear-gradient(#0c1a3add,#0c1a3a99 60%,#0c1a3a00)}.big .evh p{font-weight:600;font-size:15px}
+.past:has(+.end) .downto,.end .upto{display:none}.end.has .la{padding-top:14px}.big .scene{height:122px!important}.hero.ev.big .evh h2{font-size:25px;margin:0;flex:1}.big .scene>.evh{display:flex;align-items:baseline;gap:10px;padding:9px 16px 16px;background:linear-gradient(#0c1a3add,#0c1a3a99 60%,#0c1a3a00)}.big .evh p{font-weight:600;font-size:15px}
 .deck{overflow-y:auto;overscroll-behavior-y:auto;scrollbar-width:none;position:relative}.deck::-webkit-scrollbar{display:none}.deck.up{overscroll-behavior-y:contain}.deck.lock{overflow-y:hidden}.hero>.deck{padding:0}
 .lead{background:linear-gradient(113deg,var(--c) 70%,color-mix(in srgb,var(--c),#000 18%) 70.3%);color:#fff}.la{padding:14px 16px 12px}.has .la{padding-top:0}
 .upto,.downto{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;border:0;border-radius:0;background:none;color:#ffffffc4;font-size:14px;font-weight:600;padding:0}.upto{flex-direction:column;gap:0;line-height:1.1;padding:4px 0 6px}.upto .ic{width:30px;height:20px}.downto{position:sticky;bottom:0;background:#1c3157;color:#fff;border-top:1px solid #ffffff33}.downto .ic{width:20px}
@@ -1268,7 +1268,7 @@ if(/Practice|testing/.test(s.n))return{l:[PRACTICE,race[0]]};if(/Shootout/.test(
 if(/Qualifying/.test(s.n))return{l:[...x.qual,race[0]].slice(0,2)};
 const l=one?[race[0],one]:race.slice(0,2);/* two points, two stories */
 if(!one&&x.race.length>2&&race[1][2].some(n=>race[0][1].includes(n))){const o=race.slice(1).find(q=>!q[2].some(n=>race[0][1].includes(n)));if(o)l[1]=o}return{l}}
-if(s.r&&s.day===m.day&&RES[s.c]&&RES[s.c].stake){const b=before(s.c,s.r[0],s.r[1],!quali(m.all,s,now));return{l:twoKeys(s.c,b).map(([,p])=>[p[1],p[2]]),same:true}}
+if(s.r&&s.day===m.day&&RES[s.c]&&RES[s.c].stake){const b=before(s.c,s.r[0],s.r[1],!quali(m.all,s,now));return{l:twoKeys(s.c,b).map(([d,p])=>[p[1].includes(d.name)?p[1]:d.name+": "+p[1],p[2]]),same:true}}
 if(!C[s.c]||!e.round)return{l:[]};const t=document.createElement("template");t.innerHTML=atWeekend(s.c,e.round)[1].join("");
 return{l:[...t.content.querySelectorAll(".say")].slice(0,2).map(q=>[q.querySelector("b").textContent,q.querySelector("p").textContent]),same:!ONE[s.c]}}
 /* the result of a finished session, where there is one: [[place, who, gap], ...]. An event can carry its own, or it comes from the series' results */
