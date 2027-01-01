@@ -79,9 +79,10 @@ window.RES=Object.assign({
 ["84bb","84","Chris Pither","Toyota Gazoo Racing Australia",120,"- - - 8 Ret 14 - - - - - - - - -"],
 ["69","69","Charlie Parker","That Patio Guy",104,"18 12 Ret - - - - - - - - - - - -"],
 ["84bbb","84","Fabian Coulthard","Toyota Gazoo Racing Australia",102,"Ret 20 11 - - - - - - - - - - - -"]]},
-"V8 SuperUtes":{"src":"Race results: Wikipedia, \"2026 SuperUtes Series\", CC BY-SA 4.0.",
+"V8 SuperUtes":{"src":"Race results: Wikipedia, \"2026 SuperUtes Series\", CC BY-SA 4.0. Points for each round and final totals: series points report by <a href=\"http://www.natsoft.com.au/results\" target=\"_blank\" rel=\"noopener\">Natsoft</a>.",
+"official":1,
 "rounds":[[1,"Sydney Motorsport Park","20–22 Feb",4],[2,"Symmons Plains","22–24 May",4],[3,"Perth (Wanneroo)","31 Jul – 2 Aug",4],[4,"Bathurst","8–11 Oct",4],[5,"Gold Coast","23–25 Oct",4],[6,"Adelaide","26–29 Nov",4]],
-"stake":{"scale":{"A":[70,66,62,58,56,54,52,50,48,46,44,42,40,38,36,34,32,30,28,26,24,22,20,18,16,14,12,10,8,6,4,2],"H":[35.0,33.0,31.0,29.0,28.0,27.0,26.0,25.0,24.0,23.0,22.0,21.0,20.0,19.0,18.0,17.0,16.0,15.0,14.0,13.0,12.0,11.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0,1.0]},"fmt":["AHAA","AHAA","AHAA","AHAA","AHAA","AHAA"],"pole":5,"start":{"4":"prev"},"races":[4,4,4,4,4,4],"adj":{"4":2.0,"88":-50.0,"68":10.0,"111":2.0,"805":-15.0,"22":-17.0,"49":1.0,"26":2.0,"28":-24.0}},
+"stake":{"scale":{"A":[70,66,62,58,56,54,52,50,48,46,44,42,40,38,36,34,32,30,28,26,24,22,20,18,16,14,12,10,8,6,4,2],"H":[35.0,33.0,31.0,29.0,28.0,27.0,26.0,25.0,24.0,23.0,22.0,21.0,20.0,19.0,18.0,17.0,16.0,15.0,14.0,13.0,12.0,11.0,10.0,9.0,8.0,7.0,6.0,5.0,4.0,3.0,2.0,1.0]},"fmt":["AHAA","AHAA","AHAA","AHAA","AHAA","AHAA"],"pole":5,"start":{"4":"prev"},"races":[4,4,4,4,4,4],"fix":[{"805":-15.0,"22":-17.0,"49":1.0},{},{"4":2.0,"68":10.0,"111":2.0,"26":2,"28":-16.0},{},{"88":-50.0},{"28":-8}]},
 "drivers":[
 ["15","15","Adam Marjoram","Sieders Racing Team",1382,"6 1 2 3 4 2 2 1 2 2f 1 1 2 12 1f 1f 2p 3 1 1f 2f 5 1f 2f"],
 ["333","333","Rossi Johnson","Apogee Motorsport",1157,"4 2 3 8 6 4f 20 6 5 17 9 8 6 1f 2 2 7 4 4 4 6 1 5 4"],
